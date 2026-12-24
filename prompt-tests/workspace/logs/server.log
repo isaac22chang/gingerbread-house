@@ -1,0 +1,11 @@
+2026-12-22T00:10:00Z INFO started
+2026-12-22T01:11:00Z ERROR database timeout
+2026-12-22T02:12:00Z ERROR payment service unavailable
+2026-12-22T03:13:00Z INFO request served
+2026-12-22T04:14:00Z ERROR database timeout
+2026-12-22T05:15:00Z WARN slow query
+2026-12-22T06:10:00Z ERROR image too large
+2026-12-22T07:11:00Z ERROR database timeout
+2026-12-22T08:12:00Z ERROR payment service unavailable
+2026-12-22T00:13:00Z INFO request served
+2026-12-22T01:14:00Z ERROR database timeout

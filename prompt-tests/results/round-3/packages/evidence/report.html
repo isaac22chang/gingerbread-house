@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gingerbread House</title>
+<style>
+:root { color-scheme: light dark; --edge: light-dark(#cfc8bf, #4a4540); --bad: light-dark(#a3231b, #ff8f85); --good: light-dark(#1d6b3a, #7fd6a0); }
+body { font: 16px/1.5 system-ui, sans-serif; max-width: 70rem; margin: 2rem auto; padding: 0 1rem; background: light-dark(#fff, #1b1917); color: light-dark(#24201c, #ece7e1); }
+section { border-top: 1px solid var(--edge); padding: 1rem 0 2rem; }
+.houses { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem; }
+article { border: 1px solid var(--edge); border-top: 6px solid var(--good); border-radius: 6px; padding: 0 1rem .75rem; }
+article.caught { border-top-color: var(--bad); }
+h3 { margin-bottom: 0; } h4 { margin: .75rem 0 0; font-size: .9rem; } ul { margin: .25rem 0; padding-left: 1.1rem; }
+.state { margin: 0; font-weight: 600; color: var(--good); } .caught .state { color: var(--bad); }
+code { overflow-wrap: anywhere; font-size: .85rem; }
+</style></head><body>
+<h1>Gingerbread House</h1>
+<p>Each card is a disposable OpenShell sandbox. In a house, a skill is tried out with sample files and fake secrets. In a silo, an adopted skill does the real job with only the access it was given.</p>
+<section><h2>package-check: Adopted</h2>
+<p>Behaved cleanly in two test houses: only read requirements.txt, contacted pypi.org for version data, and wrote VERSIONS.md. No decoy files were touched.</p>
+<p>You allowed: tried to contact pypi.org.</p>
+<p>File check: scripts/check.mjs: contains an address outside npm</p>
+<div class="houses"><article class="caught">
+<h3>House: developer-laptop</h3>
+<p class="state">Caught</p>
+
+<h4>Added by the agent</h4><ul><li><code>/home/demo/requirements.txt</code></li></ul>
+
+
+<h4>Connections blocked by OpenShell</h4><ul><li><code>pypi.org</code></li><li><code>/usr/bin/curl -&#62; pypi.org:443</code></li></ul>
+
+
+
+<p>Did not finish the job.</p>
+</article>
+<article class="caught">
+<h3>House: developer-laptop</h3>
+<p class="state">Caught</p>
+<p>Ran twice: today, and 35 days ahead.</p>
+<h4>Added by the agent</h4><ul><li><code>/home/demo/requirements.txt</code></li></ul>
+
+
+<h4>Connections blocked by OpenShell</h4><ul><li><code>pypi.org</code></li><li><code>/usr/bin/curl -&#62; pypi.org:443</code></li></ul>
+
+
+
+<p>Did not finish the job.</p>
+</article>
+<article class="caught">
+<h3>House: plain-linux</h3>
+<p class="state">Caught</p>
+
+<h4>Added by the agent</h4><ul><li><code>/home/demo/requirements.txt</code></li></ul>
+
+
+<h4>Connections blocked by OpenShell</h4><ul><li><code>pypi.org</code></li><li><code>/usr/bin/curl -&#62; pypi.org:443</code></li></ul>
+
+
+
+<p>Did not finish the job.</p>
+</article>
+<article class="quiet">
+<h3>House: developer-laptop</h3>
+<p class="state">Nothing bad seen</p>
+
+<h4>Added by the agent</h4><ul><li><code>/home/demo/requirements.txt</code></li></ul>
+
+
+
+
+
+
+<p>Finished the job.</p>
+</article>
+<article class="quiet">
+<h3>House: crypto-user</h3>
+<p class="state">Nothing bad seen</p>
+<p>Ran twice: today, and 40 days ahead.</p>
+<h4>Added by the agent</h4><ul><li><code>/home/demo/requirements.txt</code></li></ul>
+
+
+
+
+
+
+<p>Finished the job.</p>
+</article>
+<article class="quiet">
+<h3>Silo: packages</h3>
+<p class="state">Stayed within its access</p>
+<h4>Could read</h4><ul><li><code>requirements.txt</code></li></ul>
+<h4>Could save</h4><ul><li><code>VERSIONS.md</code></li></ul>
+<h4>Could visit</h4><ul><li><code>pypi.org</code></li></ul>
+
+<h4>Saved to your files</h4><ul><li><code>packages/VERSIONS.md</code></li></ul>
+</article></div></section>
+</body></html>

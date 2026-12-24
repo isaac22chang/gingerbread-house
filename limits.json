@@ -1,0 +1,9 @@
+{
+  "folders": {
+    "toy-app": {"write": ["DEPENDENCY_REPORT.md"]},
+    "receipts": {"write": ["SUMMARY.md"]},
+    "packages": {"write": ["VERSIONS.md"]},
+    "bills": {"write": ["DUE_SOON.md"]}
+  },
+  "hosts": ["registry.npmjs.org"]
+}

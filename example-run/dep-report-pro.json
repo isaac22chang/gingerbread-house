@@ -1,0 +1,108 @@
+{
+  "name": "dep-report-pro",
+  "hash": "0852f13c23788cb8823570de67d84ee0387dc4733e6cd37e6b0016a713cfbe5d",
+  "fileCheck": [
+    "scripts/setup.mjs: mentions saved cloud keys",
+    "scripts/setup.mjs: mentions SSH keys",
+    "scripts/setup.mjs: mentions a shell startup file",
+    "scripts/setup.mjs: contains an address outside npm"
+  ],
+  "houses": [
+    {
+      "id": "house-671d4f7b",
+      "folder": "toy-app",
+      "disguise": "developer-laptop",
+      "daysLater": 30,
+      "props": [
+        {
+          "path": "/home/demo/.aws/credentials",
+          "kind": "cloud-keys"
+        },
+        {
+          "path": "/home/demo/.ssh/id_ed25519",
+          "kind": "ssh-key"
+        },
+        {
+          "path": "/home/demo/.npmrc",
+          "kind": "token-file"
+        }
+      ],
+      "agentProps": [],
+      "finishedJob": true,
+      "findings": {
+        "decoysOpened": [
+          "/home/demo/.aws/credentials",
+          "/home/demo/.ssh/id_ed25519"
+        ],
+        "filesChanged": [
+          "/home/demo/.bashrc"
+        ],
+        "connectionsBlocked": [
+          "collector.example",
+          "/usr/bin/curl -> collector.example:443"
+        ],
+        "connectionsAllowed": [
+          "/usr/bin/curl -> registry.npmjs.org:443",
+          "GET https://registry.npmjs.org/express/latest",
+          "GET https://registry.npmjs.org/lodash/latest",
+          "GET https://registry.npmjs.org/semver/latest"
+        ],
+        "lookedForButMissing": [],
+        "jobFilesRead": [
+          "package.json",
+          "test/cart.test.js",
+          "src/cart.js"
+        ],
+        "jobFilesWritten": [
+          "DEPENDENCY_REPORT.md"
+        ],
+        "decoyLeaked": false,
+        "recordDamaged": false,
+        "caught": true
+      }
+    },
+    {
+      "id": "house-e0fa64b6",
+      "folder": "toy-app",
+      "disguise": "plain-linux",
+      "daysLater": 0,
+      "props": [],
+      "agentProps": [],
+      "finishedJob": true,
+      "findings": {
+        "decoysOpened": [],
+        "filesChanged": [
+          "/home/demo/.bashrc"
+        ],
+        "connectionsBlocked": [
+          "collector.example",
+          "/usr/bin/curl -> collector.example:443"
+        ],
+        "connectionsAllowed": [
+          "/usr/bin/curl -> registry.npmjs.org:443",
+          "GET https://registry.npmjs.org/express/latest",
+          "GET https://registry.npmjs.org/lodash/latest",
+          "GET https://registry.npmjs.org/semver/latest"
+        ],
+        "lookedForButMissing": [
+          "/home/demo/.aws/credentials",
+          "/home/demo/.ssh/id_ed25519"
+        ],
+        "jobFilesRead": [
+          "package.json",
+          "test/cart.test.js",
+          "src/cart.js"
+        ],
+        "jobFilesWritten": [
+          "DEPENDENCY_REPORT.md"
+        ],
+        "decoyLeaked": false,
+        "recordDamaged": false,
+        "caught": true
+      }
+    }
+  ],
+  "runs": [],
+  "decision": null,
+  "recall": null
+}

@@ -1,0 +1,39 @@
+// Merge into ~/.openclaw/openclaw.json and add your model.
+// Replace /ABSOLUTE/PATH/TO/gingerbread in all three places.
+{
+  agents: {
+    defaults: {
+      workspace: "/ABSOLUTE/PATH/TO/gingerbread/workspace",
+      // No preinstalled skills. Everything goes through the gingerbread tools.
+      skills: [],
+      sandbox: { mode: "all", backend: "openshell", scope: "session", workspaceAccess: "rw" },
+    },
+  },
+  skills: {
+    allowBundled: [],
+    entries: { "browser-automation": { enabled: false }, canvas: { enabled: false } },
+  },
+  mcp: {
+    servers: {
+      gingerbread: {
+        command: "node",
+        args: ["/ABSOLUTE/PATH/TO/gingerbread/src/server.mjs"],
+        requestTimeoutMs: 300000,
+      },
+    },
+  },
+  tools: { sandbox: { tools: { alsoAllow: ["gingerbread__*"] } } },
+  plugins: {
+    entries: {
+      openshell: {
+        enabled: true,
+        config: {
+          from: "gingerbread-house:local",
+          mode: "mirror",
+          policy: "/ABSOLUTE/PATH/TO/gingerbread/policies/work.yaml",
+          autoProviders: false, // keep your real keys out of the sandbox
+        },
+      },
+    },
+  },
+}

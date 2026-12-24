@@ -1,0 +1,12 @@
+{
+  "name": "sample-app",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test" },
+  "dependencies": {
+    "express": "4.18.2",
+    "lodash": "4.17.20",
+    "semver": "7.5.0"
+  }
+}

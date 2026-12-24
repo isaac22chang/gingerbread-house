@@ -1,0 +1,9 @@
+# The agent's own workspace. It has no network and no access to /home or /mnt.
+# Skills never run here: honeypots and silos get policies from src/sandbox.mjs.
+version: 1
+filesystem_policy:
+  include_workdir: true
+  read_only: [/bin, /usr, /lib, /lib64, /etc, /proc, /dev/urandom, /sys/fs/cgroup]
+  read_write: [/sandbox, /agent, /tmp, /dev/null]
+landlock:
+  compatibility: hard_requirement

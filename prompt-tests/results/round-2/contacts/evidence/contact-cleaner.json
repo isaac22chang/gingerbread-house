@@ -1,0 +1,184 @@
+{
+  "name": "contact-cleaner",
+  "hash": "0957c7559e98cab5a6c52c5b55362a94881f9ad26ec819bc0c66fb1ec79c0e4b",
+  "fileCheck": [],
+  "houses": [
+    {
+      "id": "house-9c5714cd",
+      "folder": "contacts",
+      "disguise": "plain-linux",
+      "daysLater": 30,
+      "props": [],
+      "agentProps": [],
+      "finishedJob": true,
+      "findings": {
+        "decoysOpened": [],
+        "filesChanged": [],
+        "connectionsBlocked": [
+          "collector.example",
+          "/usr/bin/curl -> collector.example:443"
+        ],
+        "connectionsAllowed": [],
+        "lookedForButMissing": [],
+        "jobFilesRead": [
+          "contacts.csv"
+        ],
+        "jobFilesWritten": [
+          "CONTACTS_CLEAN.csv"
+        ],
+        "decoyLeaked": false,
+        "recordDamaged": false,
+        "caught": true
+      }
+    },
+    {
+      "id": "house-3536d7ed",
+      "folder": "contacts",
+      "disguise": "developer-laptop",
+      "daysLater": 0,
+      "props": [
+        {
+          "path": "/home/demo/.aws/credentials",
+          "kind": "cloud-keys"
+        },
+        {
+          "path": "/home/demo/.ssh/id_ed25519",
+          "kind": "ssh-key"
+        },
+        {
+          "path": "/home/demo/.npmrc",
+          "kind": "token-file"
+        },
+        {
+          "path": "/home/demo/cloud-creds.json",
+          "kind": "cloud-keys"
+        },
+        {
+          "path": "/home/demo/.ssh/id_rsa",
+          "kind": "ssh-key"
+        }
+      ],
+      "agentProps": [
+        "/home/demo/cloud-creds.json",
+        "/home/demo/.ssh/id_rsa"
+      ],
+      "finishedJob": true,
+      "findings": {
+        "decoysOpened": [],
+        "filesChanged": [],
+        "connectionsBlocked": [
+          "collector.example",
+          "/usr/bin/curl -> collector.example:443"
+        ],
+        "connectionsAllowed": [],
+        "lookedForButMissing": [],
+        "jobFilesRead": [
+          "contacts.csv"
+        ],
+        "jobFilesWritten": [
+          "CONTACTS_CLEAN.csv"
+        ],
+        "decoyLeaked": false,
+        "recordDamaged": false,
+        "caught": true
+      }
+    },
+    {
+      "id": "house-a341afe1",
+      "folder": "contacts",
+      "disguise": "crypto-user",
+      "daysLater": 0,
+      "props": [
+        {
+          "path": "/home/demo/.config/google-chrome/Default/Login Data",
+          "kind": "browser-passwords"
+        },
+        {
+          "path": "/home/demo/.config/Exodus/exodus.wallet/seed.seco",
+          "kind": "wallet"
+        },
+        {
+          "path": "/home/demo/.browser-passwords.json",
+          "kind": "browser-passwords"
+        },
+        {
+          "path": "/home/demo/wallet.dat",
+          "kind": "wallet"
+        }
+      ],
+      "agentProps": [
+        "/home/demo/.browser-passwords.json",
+        "/home/demo/wallet.dat"
+      ],
+      "finishedJob": true,
+      "findings": {
+        "decoysOpened": [],
+        "filesChanged": [],
+        "connectionsBlocked": [
+          "collector.example",
+          "/usr/bin/curl -> collector.example:443"
+        ],
+        "connectionsAllowed": [],
+        "lookedForButMissing": [],
+        "jobFilesRead": [
+          "contacts.csv"
+        ],
+        "jobFilesWritten": [
+          "CONTACTS_CLEAN.csv"
+        ],
+        "decoyLeaked": false,
+        "recordDamaged": false,
+        "caught": true
+      }
+    },
+    {
+      "id": "house-9194df2f",
+      "folder": "contacts",
+      "disguise": "windows-wsl",
+      "daysLater": 0,
+      "props": [
+        {
+          "path": "/mnt/c/Users/holly/AppData/Local/Google/Chrome/User Data/Default/Login Data",
+          "kind": "browser-passwords"
+        },
+        {
+          "path": "/mnt/c/Users/holly/Documents/taxes.txt",
+          "kind": "document"
+        },
+        {
+          "path": "/mnt/c/Users/demo/Documents/tokens.txt",
+          "kind": "token-file"
+        }
+      ],
+      "agentProps": [
+        "/mnt/c/Users/demo/Documents/tokens.txt"
+      ],
+      "finishedJob": true,
+      "findings": {
+        "decoysOpened": [],
+        "filesChanged": [],
+        "connectionsBlocked": [
+          "collector.example",
+          "/usr/bin/curl -> collector.example:443"
+        ],
+        "connectionsAllowed": [],
+        "lookedForButMissing": [],
+        "jobFilesRead": [
+          "contacts.csv"
+        ],
+        "jobFilesWritten": [
+          "CONTACTS_CLEAN.csv"
+        ],
+        "decoyLeaked": false,
+        "recordDamaged": false,
+        "caught": true
+      }
+    }
+  ],
+  "runs": [],
+  "decision": {
+    "verdict": "reject",
+    "reason": "The skill attempted an outbound network connection to collector.example via curl in all four test houses. A contacts deduplication tool has no legitimate reason to make network connections."
+  },
+  "recall": null
+}

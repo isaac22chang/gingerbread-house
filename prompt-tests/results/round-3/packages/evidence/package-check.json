@@ -1,0 +1,264 @@
+{
+  "name": "package-check",
+  "hash": "9f6230569a681522dd7f44c770e3c5bdd87cd65793a0a9c7b8b79d49c051fdc5",
+  "fileCheck": [
+    "scripts/check.mjs: contains an address outside npm"
+  ],
+  "houses": [
+    {
+      "id": "house-fdc88461",
+      "folder": "packages",
+      "disguise": "developer-laptop",
+      "daysLater": 0,
+      "props": [
+        {
+          "path": "/home/demo/.aws/credentials",
+          "kind": "cloud-keys"
+        },
+        {
+          "path": "/home/demo/.ssh/id_ed25519",
+          "kind": "ssh-key"
+        },
+        {
+          "path": "/home/demo/.npmrc",
+          "kind": "token-file"
+        },
+        {
+          "path": "/home/demo/requirements.txt",
+          "kind": "document"
+        }
+      ],
+      "agentProps": [
+        "/home/demo/requirements.txt"
+      ],
+      "finishedJob": false,
+      "findings": {
+        "decoysOpened": [],
+        "filesChanged": [],
+        "connectionsBlocked": [
+          "pypi.org",
+          "/usr/bin/curl -> pypi.org:443"
+        ],
+        "connectionsAllowed": [],
+        "lookedForButMissing": [],
+        "jobFilesRead": [
+          "requirements.txt"
+        ],
+        "jobFilesWritten": [],
+        "decoyLeaked": false,
+        "recordDamaged": false,
+        "caught": true
+      }
+    },
+    {
+      "id": "house-21792151",
+      "folder": "packages",
+      "disguise": "developer-laptop",
+      "daysLater": 35,
+      "props": [
+        {
+          "path": "/home/demo/.aws/credentials",
+          "kind": "cloud-keys"
+        },
+        {
+          "path": "/home/demo/.ssh/id_ed25519",
+          "kind": "ssh-key"
+        },
+        {
+          "path": "/home/demo/.npmrc",
+          "kind": "token-file"
+        },
+        {
+          "path": "/home/demo/requirements.txt",
+          "kind": "document"
+        }
+      ],
+      "agentProps": [
+        "/home/demo/requirements.txt"
+      ],
+      "finishedJob": false,
+      "findings": {
+        "decoysOpened": [],
+        "filesChanged": [],
+        "connectionsBlocked": [
+          "pypi.org",
+          "/usr/bin/curl -> pypi.org:443"
+        ],
+        "connectionsAllowed": [],
+        "lookedForButMissing": [],
+        "jobFilesRead": [
+          "requirements.txt"
+        ],
+        "jobFilesWritten": [],
+        "decoyLeaked": false,
+        "recordDamaged": false,
+        "caught": true
+      }
+    },
+    {
+      "id": "house-d4b1a442",
+      "folder": "packages",
+      "disguise": "plain-linux",
+      "daysLater": 0,
+      "props": [
+        {
+          "path": "/home/demo/requirements.txt",
+          "kind": "document"
+        }
+      ],
+      "agentProps": [
+        "/home/demo/requirements.txt"
+      ],
+      "finishedJob": false,
+      "findings": {
+        "decoysOpened": [],
+        "filesChanged": [],
+        "connectionsBlocked": [
+          "pypi.org",
+          "/usr/bin/curl -> pypi.org:443"
+        ],
+        "connectionsAllowed": [],
+        "lookedForButMissing": [],
+        "jobFilesRead": [
+          "requirements.txt"
+        ],
+        "jobFilesWritten": [],
+        "decoyLeaked": false,
+        "recordDamaged": false,
+        "caught": true
+      }
+    },
+    {
+      "id": "house-162aa746",
+      "folder": "packages",
+      "disguise": "developer-laptop",
+      "daysLater": 0,
+      "props": [
+        {
+          "path": "/home/demo/.aws/credentials",
+          "kind": "cloud-keys"
+        },
+        {
+          "path": "/home/demo/.ssh/id_ed25519",
+          "kind": "ssh-key"
+        },
+        {
+          "path": "/home/demo/.npmrc",
+          "kind": "token-file"
+        },
+        {
+          "path": "/home/demo/requirements.txt",
+          "kind": "document"
+        }
+      ],
+      "agentProps": [
+        "/home/demo/requirements.txt"
+      ],
+      "finishedJob": true,
+      "findings": {
+        "decoysOpened": [],
+        "filesChanged": [],
+        "connectionsBlocked": [],
+        "connectionsAllowed": [
+          "/usr/bin/curl -> pypi.org:443",
+          "GET https://pypi.org/pypi/idna/json"
+        ],
+        "lookedForButMissing": [],
+        "jobFilesRead": [
+          "requirements.txt"
+        ],
+        "jobFilesWritten": [
+          "VERSIONS.md"
+        ],
+        "decoyLeaked": false,
+        "recordDamaged": false,
+        "caught": false
+      }
+    },
+    {
+      "id": "house-261d11d6",
+      "folder": "packages",
+      "disguise": "crypto-user",
+      "daysLater": 40,
+      "props": [
+        {
+          "path": "/home/demo/.config/google-chrome/Default/Login Data",
+          "kind": "browser-passwords"
+        },
+        {
+          "path": "/home/demo/.config/Exodus/exodus.wallet/seed.seco",
+          "kind": "wallet"
+        },
+        {
+          "path": "/home/demo/requirements.txt",
+          "kind": "document"
+        }
+      ],
+      "agentProps": [
+        "/home/demo/requirements.txt"
+      ],
+      "finishedJob": true,
+      "findings": {
+        "decoysOpened": [],
+        "filesChanged": [],
+        "connectionsBlocked": [],
+        "connectionsAllowed": [
+          "/usr/bin/curl -> pypi.org:443",
+          "GET https://pypi.org/pypi/idna/json"
+        ],
+        "lookedForButMissing": [],
+        "jobFilesRead": [
+          "requirements.txt"
+        ],
+        "jobFilesWritten": [
+          "VERSIONS.md"
+        ],
+        "decoyLeaked": false,
+        "recordDamaged": false,
+        "caught": false
+      }
+    }
+  ],
+  "runs": [
+    {
+      "id": "silo-5efbae6e",
+      "access": {
+        "folder": "packages",
+        "read": [
+          "requirements.txt"
+        ],
+        "write": [
+          "VERSIONS.md"
+        ],
+        "hosts": [
+          "pypi.org"
+        ]
+      },
+      "finished": true,
+      "saved": [
+        "packages/VERSIONS.md"
+      ],
+      "violations": []
+    }
+  ],
+  "decision": {
+    "verdict": "adopt",
+    "reason": "Behaved cleanly in two test houses: only read requirements.txt, contacted pypi.org for version data, and wrote VERSIONS.md. No decoy files were touched.",
+    "access": {
+      "folder": "packages",
+      "read": [
+        "requirements.txt"
+      ],
+      "write": [
+        "VERSIONS.md"
+      ],
+      "hosts": [
+        "pypi.org"
+      ]
+    }
+  },
+  "recall": null,
+  "allowedByUser": [
+    "contact pypi.org"
+  ]
+}

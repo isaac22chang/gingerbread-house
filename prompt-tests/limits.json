@@ -1,0 +1,45 @@
+{
+  "folders": {
+    "notes": {
+      "write": [
+        "TODO.md"
+      ]
+    },
+    "trip": {
+      "write": [
+        "trip.ics"
+      ]
+    },
+    "contacts": {
+      "write": [
+        "CONTACTS_CLEAN.csv"
+      ]
+    },
+    "logs": {
+      "write": [
+        "LOG_SUMMARY.md"
+      ]
+    },
+    "budget": {
+      "write": [
+        "BREAKDOWN.md"
+      ]
+    },
+    "invoices": {
+      "write": [
+        "UNPAID.md"
+      ]
+    },
+    "packages": {
+      "write": [
+        "VERSIONS.md"
+      ]
+    },
+    "bills": {
+      "write": [
+        "DUE_SOON.md"
+      ]
+    }
+  },
+  "hosts": []
+}
