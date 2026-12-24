@@ -23,7 +23,7 @@ These are real runs with OpenClaw, OpenShell and GLM 5.2.
 
 - **Demo video:** All four bad skills were stopped, three in honeypots and one during the real job. Three clean skills finished their work, one of them after I allowed it to use pypi.org. See [the full conversation](example-run/agent-session.md) and [the evidence](example-run/).
 - **Everyday requests:** I tried eight requests with five clean and five bad skills over four rounds. No clean skill was wrongly rejected. However, one bad skill got through in the first round by writing the wrong account number on an invoice. See [every result](prompt-tests/README.md).
-- **Fake skills from this month:** I tested four harmless mini versions of the fake skills reported on skills.sh. Two were caught, including one that turned bad after it was approved. Two weren't detected, although they did nothing in our sandboxes. See [what happened](skills-sh-tests/README.md).
+- **This month's skills.sh attack:** I rebuilt tricks reported in the real attack as four harmless mini versions, including ones based on the fake `vercel-react-best-practices` copies and `3d-web-experience`. Two were caught, including one that turned bad after it was approved. Two weren't detected, although they did nothing in our sandboxes. See [what happened](skills-sh-tests/README.md).
 
 ## Try it
 
