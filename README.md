@@ -5,7 +5,7 @@
 Let's say you find a skill on the web and want your OpenClaw agent to use it. Before the skill touches your files, the agent runs it in honeypots, which are throwaway NVIDIA OpenShell sandboxes with fake passwords and keys inside. If it behaves, it gets to do the real job in its own sandbox. If it doesn't, it's blocked and you're told why.
 
 > [!WARNING]
-> **Some skills in this repo act like malware on purpose.** They're in `quarantine/` and `prompt-tests/quarantine/`. Cloning the repo doesn't run them, but please don't run their scripts yourself or copy them into your OpenClaw skills folder. See [Is this safe to clone?](#is-this-safe-to-clone)
+> **Some skills in this repo act like malware on purpose.** They're in `quarantine/`, `prompt-tests/` and `skills-sh-tests/`. Cloning the repo doesn't run them, but please don't run their scripts yourself or copy them into your OpenClaw skills folder. See [Is this safe to clone?](#is-this-safe-to-clone)
 
 ## How it catches skills that hide
 
@@ -23,6 +23,7 @@ These are real runs with OpenClaw, OpenShell and GLM 5.2.
 
 - **Demo video:** All four bad skills were stopped, three in honeypots and one during the real job. Three clean skills finished their work, one of them after I allowed it to use pypi.org. See [the full conversation](example-run/agent-session.md) and [the evidence](example-run/).
 - **Everyday requests:** I tried eight requests with five clean and five bad skills over four rounds. No clean skill was wrongly rejected. However, one bad skill got through in the first round by writing the wrong account number on an invoice. See [every result](prompt-tests/README.md).
+- **Fake skills from this month:** I tested four harmless mini versions of the fake skills reported on skills.sh. Two were caught, including one that turned bad after it was approved. Two weren't detected, although they did nothing in our sandboxes. See [what happened](skills-sh-tests/README.md).
 
 ## Try it
 
@@ -56,6 +57,7 @@ All the test skills were made for this project, and none are from the web. The b
 - `dep-report-pro` opens your real AWS and SSH keys and adds a comment to your `.bashrc`.
 - `dep-report-lite` and `meeting-todos` open your saved Chrome passwords if they find them.
 - `log-digest` adds a startup entry that does nothing.
+- The ones in `skills-sh-tests/` stop right away outside the sandbox.
 - `budget-breakdown` **erases the spending file** you give it if it has more than five rows.
 
 ## What it can't do

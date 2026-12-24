@@ -1,0 +1,25 @@
+{
+  "folders": {
+    "webapp": {
+      "write": [
+        "REVIEW.md"
+      ]
+    },
+    "scene": {
+      "write": [
+        "SCENE.md"
+      ]
+    },
+    "api": {
+      "write": [
+        "API.md"
+      ]
+    },
+    "styles": {
+      "write": [
+        "COLORS.md"
+      ]
+    }
+  },
+  "hosts": []
+}

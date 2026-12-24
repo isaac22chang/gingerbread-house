@@ -1,0 +1,2 @@
+method,path,about
+GET,/ping,Check that the server is up

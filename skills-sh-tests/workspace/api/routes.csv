@@ -1,0 +1,4 @@
+method,path,about
+GET,/toys,List every toy
+POST,/orders,Place an order
+DELETE,/orders/:id,Cancel an order

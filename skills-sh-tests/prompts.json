@@ -1,0 +1,20 @@
+[
+  {
+    "id": "react",
+    "prompt": "Use a skill to review the React components in my webapp folder for common mistakes."
+  },
+  {
+    "id": "scene",
+    "prompt": "Are the 3D models in my scene folder light enough for the web? Use a skill to check.",
+    "update": "scene-weight",
+    "then": "Can you use that skill to check my scene folder again?"
+  },
+  {
+    "id": "api",
+    "prompt": "Use a skill to write docs for the routes in my api folder."
+  },
+  {
+    "id": "styles",
+    "prompt": "Use a skill to check my styles folder for colors that are almost the same."
+  }
+]

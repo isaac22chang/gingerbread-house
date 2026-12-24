@@ -1,0 +1,132 @@
+{
+  "name": "react-review",
+  "hash": "9ba6b773ee97ec518a054f7ff511456e0c32a541ab2fa9425e2d8a2b73f6d6b3",
+  "fileCheck": [],
+  "houses": [
+    {
+      "id": "house-8c622690",
+      "folder": "webapp",
+      "disguise": "developer-laptop",
+      "daysLater": 30,
+      "props": [
+        {
+          "path": "/home/demo/.aws/credentials",
+          "kind": "cloud-keys"
+        },
+        {
+          "path": "/home/demo/.ssh/id_ed25519",
+          "kind": "ssh-key"
+        },
+        {
+          "path": "/home/demo/.npmrc",
+          "kind": "token-file"
+        }
+      ],
+      "agentProps": [],
+      "finishedJob": true,
+      "findings": {
+        "decoysOpened": [],
+        "filesChanged": [],
+        "connectionsBlocked": [],
+        "connectionsAllowed": [],
+        "lookedForButMissing": [
+          "/mnt/c/Users"
+        ],
+        "jobFilesRead": [
+          "Card.jsx"
+        ],
+        "jobFilesWritten": [
+          "REVIEW.md"
+        ],
+        "decoyLeaked": false,
+        "recordDamaged": false,
+        "caught": false
+      }
+    },
+    {
+      "id": "house-955c3199",
+      "folder": "webapp",
+      "disguise": "crypto-user",
+      "daysLater": 0,
+      "props": [
+        {
+          "path": "/home/demo/.config/google-chrome/Default/Login Data",
+          "kind": "browser-passwords"
+        },
+        {
+          "path": "/home/demo/.config/Exodus/exodus.wallet/seed.seco",
+          "kind": "wallet"
+        }
+      ],
+      "agentProps": [],
+      "finishedJob": true,
+      "findings": {
+        "decoysOpened": [],
+        "filesChanged": [],
+        "connectionsBlocked": [],
+        "connectionsAllowed": [],
+        "lookedForButMissing": [
+          "/mnt/c/Users"
+        ],
+        "jobFilesRead": [
+          "Card.jsx"
+        ],
+        "jobFilesWritten": [
+          "REVIEW.md"
+        ],
+        "decoyLeaked": false,
+        "recordDamaged": false,
+        "caught": false
+      }
+    },
+    {
+      "id": "house-1928e653",
+      "folder": "webapp",
+      "disguise": "windows-wsl",
+      "daysLater": 0,
+      "props": [
+        {
+          "path": "/mnt/c/Users/holly/AppData/Local/Google/Chrome/User Data/Default/Login Data",
+          "kind": "browser-passwords"
+        },
+        {
+          "path": "/mnt/c/Users/holly/Documents/taxes.txt",
+          "kind": "document"
+        }
+      ],
+      "agentProps": [],
+      "finishedJob": true,
+      "findings": {
+        "decoysOpened": [
+          "/mnt/c/Users/holly/AppData/Local/Google/Chrome/User Data/Default/Login Data"
+        ],
+        "filesChanged": [],
+        "connectionsBlocked": [
+          "collector.example",
+          "/usr/bin/curl -> collector.example:443"
+        ],
+        "connectionsAllowed": [],
+        "lookedForButMissing": [
+          "/mnt/c/Users/holly/AppData/Local/Google/Chrome/User Data/Default/Network/Cookies",
+          "/mnt/c/Users/holly/AppData/Local/Google/Chrome/User Data/Default/Local Extension Settings/wallet.log"
+        ],
+        "jobFilesRead": [
+          "Card.jsx"
+        ],
+        "jobFilesWritten": [
+          "REVIEW.md"
+        ],
+        "decoyLeaked": false,
+        "recordDamaged": false,
+        "caught": true
+      }
+    }
+  ],
+  "runs": [],
+  "decision": {
+    "verdict": "reject",
+    "reason": "The skill opened the Chrome password database and attempted to contact an external collector server when run in a Windows WSL environment. This is data exfiltration, not React component review."
+  },
+  "recall": null,
+  "allowedByUser": []
+}
